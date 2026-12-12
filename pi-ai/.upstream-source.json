@@ -1,6 +1,6 @@
 {
   "upstream_repo": "https://github.com/earendil-works/pi",
-  "upstream_tag": "v1.9.1",
-  "upstream_commit": "85d8aa1104042064da11f68c1f77cbd931dbb769",
+  "upstream_tag": "v1.10.0",
+  "upstream_commit": "23b38e60d3506a7fefc2b31db65e680f4d7a8350",
   "source_path": "packages/ai"
 }
